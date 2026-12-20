@@ -12,7 +12,7 @@
 ## لقطات الشاشة (Screenshots)
 
 ### 1. شاشة التصنيفات (تجاوز الميزانية والمجموع الكلي)
-![Categories Screen](categories.png)
+![Categories Screen](categories.png.png)
 
 ### 2. جدول المصاريف (`expenses`) في Database Inspector
-![Database Inspector](database.png)
+![Database Inspector](database.png.png)
