@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MyAllowance" parent="Theme.Material3.DayNight">
+    </style>
+    <style name="Theme.MyAllowance" parent="Base.Theme.MyAllowance" />
+</resources>
